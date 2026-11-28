@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-11-28T17:33:00.841Z",
+  "last_updated_utc": "2026-11-28T22:55:27.672Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -24,6 +24,17 @@
         "label": "Egg",
         "colors": [
           "gold",
+          "white"
+        ]
+      },
+      {
+        "time": "MIDDAY",
+        "at": "",
+        "draw_no": "38809",
+        "number": "20",
+        "label": "Sick Person",
+        "colors": [
+          "white",
           "white"
         ]
       }
