@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-01T16:24:07.415Z",
+  "last_updated_utc": "2026-12-03T16:26:18.387Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -8,11 +8,11 @@
       {
         "time": "EARLYBIRD",
         "at": "8:30AM",
-        "draw_no": "38825",
-        "number": "25",
-        "label": "John Crow",
+        "draw_no": "38837",
+        "number": "35",
+        "label": "Goat",
         "colors": [
-          "gold",
+          "white",
           "red"
         ]
       }
@@ -22,27 +22,27 @@
     "title": "Lotto",
     "drawDate": "",
     "numbers": [
-      "5",
+      "4",
       "7",
-      "10",
-      "13",
-      "23",
-      "38"
+      "16",
+      "24",
+      "28",
+      "34"
     ],
-    "bonus": "16",
+    "bonus": "27",
     "next_jackpot": null
   },
   "super_lotto": {
     "title": "Super Lotto",
     "drawDate": "",
     "numbers": [
-      "11",
-      "19",
-      "23",
-      "27",
-      "32"
+      "3",
+      "9",
+      "17",
+      "22",
+      "30"
     ],
-    "bonus": "4",
+    "bonus": null,
     "next_jackpot": null
   }
 }
