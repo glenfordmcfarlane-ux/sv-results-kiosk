@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-06T13:11:42.690Z",
+  "last_updated_utc": "2026-12-07T02:40:28.943Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -8,55 +8,33 @@
       {
         "time": "EARLYBIRD",
         "at": "8:30AM",
-        "draw_no": "38849",
-        "number": "12",
-        "label": "Head",
+        "draw_no": "38855",
+        "number": "35",
+        "label": "Goat",
         "colors": [
           "white",
-          "white"
+          "red"
         ]
       },
       {
         "time": "MORNING",
         "at": "10:30AM",
-        "draw_no": "38850",
-        "number": "8",
-        "label": "Belly",
+        "draw_no": "38856",
+        "number": "11",
+        "label": "Dog",
         "colors": [
-          "white",
-          "red"
+          "gold",
+          "white"
         ]
       },
       {
         "time": "MIDDAY",
         "at": "",
-        "draw_no": "38851",
-        "number": "12",
-        "label": "Head",
-        "colors": [
-          "gold",
-          "red"
-        ]
-      },
-      {
-        "time": "MIDAFTERNOON",
-        "at": "",
-        "draw_no": "38852",
-        "number": "34",
-        "label": "Baby",
+        "draw_no": "38857",
+        "number": "23",
+        "label": "Black Man",
         "colors": [
           "white",
-          "red"
-        ]
-      },
-      {
-        "time": "DRIVETIME",
-        "at": "",
-        "draw_no": "38853",
-        "number": "19",
-        "label": "Silver Money",
-        "colors": [
-          "gold",
           "red"
         ]
       }
