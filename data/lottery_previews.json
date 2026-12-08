@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-07T12:07:33.796Z",
+  "last_updated_utc": "2026-12-08T01:54:37.312Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -8,20 +8,20 @@
       {
         "time": "EARLYBIRD",
         "at": "8:30AM",
-        "draw_no": "38855",
-        "number": "35",
-        "label": "Goat",
+        "draw_no": "38861",
+        "number": "15",
+        "label": "Rat",
         "colors": [
           "white",
-          "red"
+          "white"
         ]
       },
       {
         "time": "MORNING",
         "at": "10:30AM",
-        "draw_no": "38856",
-        "number": "11",
-        "label": "Dog",
+        "draw_no": "38862",
+        "number": "30",
+        "label": "Fish",
         "colors": [
           "gold",
           "white"
@@ -30,45 +30,23 @@
       {
         "time": "MIDDAY",
         "at": "",
-        "draw_no": "38857",
-        "number": "23",
-        "label": "Black Man",
+        "draw_no": "38863",
+        "number": "1",
+        "label": "Duppy",
         "colors": [
-          "white",
-          "red"
+          "gold",
+          "white"
         ]
       },
       {
         "time": "MIDAFTERNOON",
         "at": "",
-        "draw_no": "38858",
-        "number": "28",
-        "label": "Fowl",
-        "colors": [
-          "white",
-          "white"
-        ]
-      },
-      {
-        "time": "DRIVETIME",
-        "at": "",
-        "draw_no": "38859",
-        "number": "2",
-        "label": "Small Fire",
-        "colors": [
-          "white",
-          "white"
-        ]
-      },
-      {
-        "time": "EVENING",
-        "at": "8:25PM",
-        "draw_no": "38860",
-        "number": "1",
-        "label": "Duppy",
+        "draw_no": "38864",
+        "number": "15",
+        "label": "Rat",
         "colors": [
           "gold",
-          "red"
+          "white"
         ]
       }
     ]
