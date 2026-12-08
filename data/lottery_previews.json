@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-08T12:48:19.392Z",
+  "last_updated_utc": "2026-12-08T23:48:27.159Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -8,9 +8,9 @@
       {
         "time": "EARLYBIRD",
         "at": "8:30AM",
-        "draw_no": "38861",
-        "number": "15",
-        "label": "Rat",
+        "draw_no": "38867",
+        "number": "13",
+        "label": "Police",
         "colors": [
           "white",
           "white"
@@ -19,56 +19,34 @@
       {
         "time": "MORNING",
         "at": "10:30AM",
-        "draw_no": "38862",
-        "number": "30",
-        "label": "Fish",
+        "draw_no": "38868",
+        "number": "21",
+        "label": "Bad Girl",
         "colors": [
-          "gold",
-          "white"
+          "white",
+          "red"
         ]
       },
       {
         "time": "MIDDAY",
         "at": "",
-        "draw_no": "38863",
-        "number": "1",
-        "label": "Duppy",
+        "draw_no": "38869",
+        "number": "16",
+        "label": "Young Girl",
         "colors": [
-          "gold",
-          "white"
+          "white",
+          "red"
         ]
       },
       {
         "time": "MIDAFTERNOON",
         "at": "",
-        "draw_no": "38864",
-        "number": "15",
-        "label": "Rat",
+        "draw_no": "38870",
+        "number": "6",
+        "label": "Strong Man",
         "colors": [
           "gold",
-          "white"
-        ]
-      },
-      {
-        "time": "DRIVETIME",
-        "at": "",
-        "draw_no": "38865",
-        "number": "9",
-        "label": "Cow",
-        "colors": [
-          "white",
-          "white"
-        ]
-      },
-      {
-        "time": "EVENING",
-        "at": "8:25PM",
-        "draw_no": "38866",
-        "number": "35",
-        "label": "Goat",
-        "colors": [
-          "white",
-          "white"
+          "red"
         ]
       }
     ]
