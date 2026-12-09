@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-08T23:48:27.159Z",
+  "last_updated_utc": "2026-12-09T08:00:37.115Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -48,6 +48,28 @@
           "gold",
           "red"
         ]
+      },
+      {
+        "time": "DRIVETIME",
+        "at": "",
+        "draw_no": "38871",
+        "number": "29",
+        "label": "Parson",
+        "colors": [
+          "white",
+          "red"
+        ]
+      },
+      {
+        "time": "EVENING",
+        "at": "8:25PM",
+        "draw_no": "38872",
+        "number": "24",
+        "label": "Fresh Water",
+        "colors": [
+          "gold",
+          "red"
+        ]
       }
     ]
   },
@@ -69,13 +91,13 @@
     "title": "Super Lotto",
     "drawDate": "",
     "numbers": [
-      "12",
-      "18",
-      "24",
-      "26",
-      "35"
+      "1",
+      "8",
+      "14",
+      "31",
+      "33"
     ],
-    "bonus": "10",
+    "bonus": "6",
     "next_jackpot": null
   }
 }
