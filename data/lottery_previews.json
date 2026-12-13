@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-12T11:15:08.960Z",
+  "last_updated_utc": "2026-12-13T02:59:49.621Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -8,9 +8,9 @@
       {
         "time": "EARLYBIRD",
         "at": "8:30AM",
-        "draw_no": "38885",
-        "number": "21",
-        "label": "Bad Girl",
+        "draw_no": "38891",
+        "number": "14",
+        "label": "Mouth",
         "colors": [
           "white",
           "red"
@@ -19,34 +19,34 @@
       {
         "time": "MORNING",
         "at": "10:30AM",
-        "draw_no": "38886",
-        "number": "33",
-        "label": "Big House",
+        "draw_no": "38892",
+        "number": "32",
+        "label": "Gold",
         "colors": [
           "gold",
-          "white"
+          "gold"
         ]
       },
       {
         "time": "MIDDAY",
         "at": "",
-        "draw_no": "38887",
-        "number": "13",
-        "label": "Police",
+        "draw_no": "38893",
+        "number": "6",
+        "label": "Strong Man",
         "colors": [
-          "gold",
-          "red"
+          "white",
+          "white"
         ]
       },
       {
         "time": "MIDAFTERNOON",
         "at": "",
-        "draw_no": "38888",
-        "number": "5",
-        "label": "Thief",
+        "draw_no": "38894",
+        "number": "35",
+        "label": "Goat",
         "colors": [
           "white",
-          "red"
+          "white"
         ]
       }
     ]
