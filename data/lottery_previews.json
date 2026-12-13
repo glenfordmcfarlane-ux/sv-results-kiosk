@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-13T02:59:49.621Z",
+  "last_updated_utc": "2026-12-13T17:23:25.213Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -8,42 +8,20 @@
       {
         "time": "EARLYBIRD",
         "at": "8:30AM",
-        "draw_no": "38891",
-        "number": "14",
-        "label": "Mouth",
+        "draw_no": "38897",
+        "number": "33",
+        "label": "Big House",
         "colors": [
-          "white",
+          "gold",
           "red"
         ]
       },
       {
         "time": "MORNING",
         "at": "10:30AM",
-        "draw_no": "38892",
-        "number": "32",
-        "label": "Gold",
-        "colors": [
-          "gold",
-          "gold"
-        ]
-      },
-      {
-        "time": "MIDDAY",
-        "at": "",
-        "draw_no": "38893",
-        "number": "6",
-        "label": "Strong Man",
-        "colors": [
-          "white",
-          "white"
-        ]
-      },
-      {
-        "time": "MIDAFTERNOON",
-        "at": "",
-        "draw_no": "38894",
-        "number": "35",
-        "label": "Goat",
+        "draw_no": "38898",
+        "number": "33",
+        "label": "Big House",
         "colors": [
           "white",
           "white"
@@ -55,27 +33,27 @@
     "title": "Lotto",
     "drawDate": "",
     "numbers": [
-      "1",
-      "4",
-      "6",
-      "14",
-      "33",
-      "38"
+      "5",
+      "10",
+      "12",
+      "18",
+      "25",
+      "31"
     ],
-    "bonus": "23",
+    "bonus": "6",
     "next_jackpot": null
   },
   "super_lotto": {
     "title": "Super Lotto",
     "drawDate": "",
     "numbers": [
-      "1",
-      "8",
-      "14",
-      "31",
-      "33"
+      "6",
+      "18",
+      "28",
+      "30",
+      "35"
     ],
-    "bonus": "6",
+    "bonus": "3",
     "next_jackpot": null
   }
 }
