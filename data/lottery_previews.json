@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-14T07:06:36.886Z",
+  "last_updated_utc": "2026-12-15T03:31:12.763Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -8,31 +8,31 @@
       {
         "time": "EARLYBIRD",
         "at": "8:30AM",
-        "draw_no": "38897",
-        "number": "33",
-        "label": "Big House",
-        "colors": [
-          "gold",
-          "red"
-        ]
-      },
-      {
-        "time": "MORNING",
-        "at": "10:30AM",
-        "draw_no": "38898",
-        "number": "33",
-        "label": "Big House",
+        "draw_no": "38903",
+        "number": "24",
+        "label": "Fresh Water",
         "colors": [
           "white",
           "white"
         ]
       },
       {
+        "time": "MORNING",
+        "at": "10:30AM",
+        "draw_no": "38904",
+        "number": "34",
+        "label": "Baby",
+        "colors": [
+          "gold",
+          "red"
+        ]
+      },
+      {
         "time": "MIDDAY",
         "at": "",
-        "draw_no": "38899",
-        "number": "29",
-        "label": "Parson",
+        "draw_no": "38905",
+        "number": "24",
+        "label": "Fresh Water",
         "colors": [
           "white",
           "white"
@@ -41,34 +41,12 @@
       {
         "time": "MIDAFTERNOON",
         "at": "",
-        "draw_no": "38900",
-        "number": "2",
-        "label": "Small Fire",
+        "draw_no": "38906",
+        "number": "4",
+        "label": "Egg",
         "colors": [
-          "gold",
+          "white",
           "white"
-        ]
-      },
-      {
-        "time": "DRIVETIME",
-        "at": "",
-        "draw_no": "38901",
-        "number": "5",
-        "label": "Thief",
-        "colors": [
-          "gold",
-          "white"
-        ]
-      },
-      {
-        "time": "EVENING",
-        "at": "8:25PM",
-        "draw_no": "38902",
-        "number": "35",
-        "label": "Goat",
-        "colors": [
-          "gold",
-          "red"
         ]
       }
     ]
