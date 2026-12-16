@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-16T10:19:05.186Z",
+  "last_updated_utc": "2026-12-16T19:57:52.180Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -8,20 +8,20 @@
       {
         "time": "EARLYBIRD",
         "at": "8:30AM",
-        "draw_no": "38909",
-        "number": "24",
-        "label": "Fresh Water",
+        "draw_no": "38915",
+        "number": "7",
+        "label": "Married Woman",
         "colors": [
-          "gold",
-          "white"
+          "white",
+          "red"
         ]
       },
       {
         "time": "MORNING",
         "at": "10:30AM",
-        "draw_no": "38910",
-        "number": "26",
-        "label": "White Man",
+        "draw_no": "38916",
+        "number": "4",
+        "label": "Egg",
         "colors": [
           "gold",
           "red"
@@ -30,42 +30,9 @@
       {
         "time": "MIDDAY",
         "at": "",
-        "draw_no": "38911",
-        "number": "36",
-        "label": "Old Lady",
-        "colors": [
-          "gold",
-          "white"
-        ]
-      },
-      {
-        "time": "MIDAFTERNOON",
-        "at": "",
-        "draw_no": "38912",
-        "number": "32",
-        "label": "Gold",
-        "colors": [
-          "gold",
-          "gold"
-        ]
-      },
-      {
-        "time": "DRIVETIME",
-        "at": "",
-        "draw_no": "38913",
-        "number": "19",
-        "label": "Silver Money",
-        "colors": [
-          "white",
-          "red"
-        ]
-      },
-      {
-        "time": "EVENING",
-        "at": "8:25PM",
-        "draw_no": "38914",
-        "number": "21",
-        "label": "Bad Girl",
+        "draw_no": "38917",
+        "number": "31",
+        "label": "Lizard",
         "colors": [
           "white",
           "red"
