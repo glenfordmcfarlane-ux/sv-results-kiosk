@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-17T19:15:34.181Z",
+  "last_updated_utc": "2026-12-17T22:52:50.964Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -36,6 +36,17 @@
         "colors": [
           "white",
           "white"
+        ]
+      },
+      {
+        "time": "MIDAFTERNOON",
+        "at": "",
+        "draw_no": "38924",
+        "number": "5",
+        "label": "Thief",
+        "colors": [
+          "white",
+          "red"
         ]
       }
     ]
