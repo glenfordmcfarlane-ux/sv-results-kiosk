@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-17T01:21:05.520Z",
+  "last_updated_utc": "2026-12-17T07:26:45.339Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -44,14 +44,14 @@
     "title": "Lotto",
     "drawDate": "",
     "numbers": [
-      "5",
-      "10",
-      "12",
-      "18",
-      "25",
-      "31"
+      "4",
+      "9",
+      "11",
+      "14",
+      "17",
+      "29"
     ],
-    "bonus": "6",
+    "bonus": "10",
     "next_jackpot": null
   },
   "super_lotto": {
