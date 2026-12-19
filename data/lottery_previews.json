@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-19T17:34:23.502Z",
+  "last_updated_utc": "2026-12-19T20:29:40.492Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -25,6 +25,17 @@
         "colors": [
           "gold",
           "white"
+        ]
+      },
+      {
+        "time": "MIDDAY",
+        "at": "",
+        "draw_no": "38935",
+        "number": "26",
+        "label": "White Man",
+        "colors": [
+          "gold",
+          "red"
         ]
       }
     ]
