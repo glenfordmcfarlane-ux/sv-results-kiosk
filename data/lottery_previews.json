@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-20T18:32:41.278Z",
+  "last_updated_utc": "2026-12-20T21:53:30.667Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -22,6 +22,28 @@
         "draw_no": "38940",
         "number": "29",
         "label": "Parson",
+        "colors": [
+          "white",
+          "white"
+        ]
+      },
+      {
+        "time": "MIDDAY",
+        "at": "",
+        "draw_no": "38941",
+        "number": "25",
+        "label": "John Crow",
+        "colors": [
+          "white",
+          "white"
+        ]
+      },
+      {
+        "time": "MIDAFTERNOON",
+        "at": "",
+        "draw_no": "38942",
+        "number": "33",
+        "label": "Big House",
         "colors": [
           "white",
           "white"
