@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2026-12-27T19:15:15.357Z",
+  "last_updated_utc": "2026-12-28T02:42:43.329Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -35,6 +35,17 @@
         "label": "Rat",
         "colors": [
           "gold",
+          "white"
+        ]
+      },
+      {
+        "time": "MIDAFTERNOON",
+        "at": "",
+        "draw_no": "38978",
+        "number": "1",
+        "label": "Duppy",
+        "colors": [
+          "white",
           "white"
         ]
       }
