@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2027-01-01T10:39:23.843Z",
+  "last_updated_utc": "2027-01-01T18:32:19.763Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -8,44 +8,33 @@
       {
         "time": "EARLYBIRD",
         "at": "8:30AM",
-        "draw_no": "38999",
-        "number": "14",
-        "label": "Mouth",
+        "draw_no": "39005",
+        "number": "6",
+        "label": "Strong Man",
         "colors": [
-          "white",
+          "gold",
           "red"
         ]
       },
       {
         "time": "MORNING",
         "at": "10:30AM",
-        "draw_no": "39000",
-        "number": "31",
-        "label": "Lizard",
-        "colors": [
-          "white",
-          "red"
-        ]
-      },
-      {
-        "time": "MIDDAY",
-        "at": "",
-        "draw_no": "39001",
-        "number": "10",
-        "label": "Small House",
+        "draw_no": "39006",
+        "number": "34",
+        "label": "Baby",
         "colors": [
           "white",
           "white"
         ]
       },
       {
-        "time": "MIDAFTERNOON",
+        "time": "MIDDAY",
         "at": "",
-        "draw_no": "39002",
-        "number": "10",
-        "label": "Small House",
+        "draw_no": "39007",
+        "number": "33",
+        "label": "Big House",
         "colors": [
-          "white",
+          "gold",
           "white"
         ]
       }
