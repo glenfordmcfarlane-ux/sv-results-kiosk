@@ -1,6 +1,6 @@
 {
   "source": "https://www.jamaicaindex.com/lottery/jamaica-lotto-results-for-today",
-  "last_updated_utc": "2027-01-01T18:32:19.763Z",
+  "last_updated_utc": "2027-01-02T00:02:45.599Z",
   "cash_pot": {
     "title": "Cash Pot",
     "drawDate": "",
@@ -35,6 +35,28 @@
         "label": "Big House",
         "colors": [
           "gold",
+          "white"
+        ]
+      },
+      {
+        "time": "MIDAFTERNOON",
+        "at": "",
+        "draw_no": "39008",
+        "number": "13",
+        "label": "Police",
+        "colors": [
+          "white",
+          "white"
+        ]
+      },
+      {
+        "time": "DRIVETIME",
+        "at": "",
+        "draw_no": "39009",
+        "number": "16",
+        "label": "Young Girl",
+        "colors": [
+          "white",
           "white"
         ]
       }
